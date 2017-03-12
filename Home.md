@@ -1,7 +1,7 @@
 ##Welcome to the Minecraft InventoryAPI wiki!
 # Content:
-+ [Home]()
-+ [First steps]()
++ [[Home|Home]]
++ [[First Steps|First-Steps]]
 + [Containers]()
 + [Elements]()
 + [Layouts]()
