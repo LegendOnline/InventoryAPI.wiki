@@ -25,8 +25,8 @@ gui.draw(player); //this makes the player open the inventory
 ##Result:
 Now we have an inventory that basically does.. nothing.. Nice!<br>
 By default all elements (items) are locked, so you cant move, click or shift them out of the inventory.<br>
-Remember: the inventory contents are **not** recomputed by calling `.draw()` because of performance reasons.
-
+Remember: the inventory contents are **not** recomputed by calling `.draw()` because of performance reasons.<br>
+**Next tutorial:** [[Lock/Unlock & Events|First-Steps]]
 ##Articles you might be interested in:
 + [ExactLayout]()
 + [GUILabel]()
