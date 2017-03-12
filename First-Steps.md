@@ -21,6 +21,12 @@ I will try to quickly sum up how to create an working, good looking inventory in
             McGui gui = new McGui(Test.plugin,"First Steps", layout);
             gui.draw(player); //this makes the player open the inventory
 ```
+
+##Result:
+Now we have an inventory that basically does.. nothing.. Nice!<br>
+By default all elements (items) are locked, so you cant move, click or shift them out of the inventory.<br>
+Remember: the inventory contents are **not** recomputed by calling `.draw()` because of performance reasons.
+
 ##Articles you might be interested in:
 + [ExactLayout]()
 + [GUILabel]()
