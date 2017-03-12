@@ -1,4 +1,4 @@
-You don't want read all these Pages ? GOOD!<br>
+You don't want to read all these Pages ? GOOD!<br>
 This is the perfect Page for you.<br>
 I will try to quickly sum up how to create an working, good looking inventory in a few lines of code!<br>
 
