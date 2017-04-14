@@ -13,7 +13,7 @@
     + [[GUIProgressBar|First-Steps]]
  + [[Creating a Guiception|First-Steps]]
  + Quick Info:
-  + Containers:
+   + Containers:
     + [[McGui|First-Steps]]
      + [[GUISubContainer|First-Steps]]
   + Elements:
