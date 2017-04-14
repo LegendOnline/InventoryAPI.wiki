@@ -2,16 +2,16 @@
 # Content:
 + [[Home|Home]]
 + Tutorial:
- + [[First Steps|First-Steps]]
- + [[Lock/Unlock & Events|First-Steps]]
- + [[Using different layouts|First-Steps]]
-   + [[ListLayout|First-Steps]]
-    + [[ModelLayout|First-Steps]]
- + [[Using different elements|First-Steps]]
-   + [[GUILinkedLabel|First-Steps]]
-    + [[GUICounter|First-Steps]]
-    + [[GUIProgressBar|First-Steps]]
- + [[Creating a Guiception|First-Steps]]
+  + [[First Steps|First-Steps]]
+  + [[Lock/Unlock & Events|First-Steps]]
+  + [[Using different layouts|First-Steps]]
+    + [[ListLayout|First-Steps]]
+     + [[ModelLayout|First-Steps]]
+  + [[Using different elements|First-Steps]]
+    + [[GUILinkedLabel|First-Steps]]
+     + [[GUICounter|First-Steps]]
+     + [[GUIProgressBar|First-Steps]]
+  + [[Creating a Guiception|First-Steps]]
  + Quick Info:
    + Containers:
      + [[McGui|First-Steps]]
