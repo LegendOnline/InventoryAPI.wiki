@@ -1,4 +1,4 @@
-##Welcome to the Minecraft InventoryAPI wiki!
+## Welcome to the Minecraft InventoryAPI wiki!
 # Content:
 + [[Home|Home]]
 + Tutorial:
