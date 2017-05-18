@@ -6,7 +6,7 @@ I will try to quickly sum up how to create an working, good looking inventory in
 ![](https://www.dropbox.com/s/o7o4854bv1qycge/2017-03-12_23.21.30.png?dl=1)
 ## Code:
 ```java
-//firstly, we create an layout, this determines how our inventory should look like
+//firstly, we create a layout, this determines how our inventory should look like
 ExactLayout layout = new ExactLayout("rrrgggrrr",
                                      "bbbgdgbbb", //you may recognize this code style from recipe initialization
                                      "rrrgggrrr");//every character represents one slot in your inventory
@@ -17,7 +17,7 @@ layout.set('g', new GUILabel("gold", Material.GOLD_BLOCK));                    /
 layout.set('b', new GUILabel("black", Material.STAINED_GLASS_PANE,(byte) 15));//<- sub id of block STAINED_GLASS_PANE (e.g. black)
 layout.set('d', new GUILabel("diamond", Material.DIAMOND_BLOCK));
 
-//The McGui class represents a openable inventory with title "First Steps" and our previously created layout
+//The McGui class represents an openable inventory with title "First Steps" and our previously created layout
 McGui gui = new McGui(Test.plugin,"First Steps", layout);
 gui.draw(player); //this makes the player open the inventory
 ```
