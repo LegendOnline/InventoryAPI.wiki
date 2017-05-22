@@ -3,7 +3,7 @@
 + [[Home|Home]]
 + Tutorial:
   + [[First Steps|First-Steps]]
-  + [[Lock/Unlock & Events|First-Steps]]
+  + [[Lock/Unlock & Events|Lock-Unlock-&-Events]]
   + [[Using different layouts|First-Steps]]
     + [[ListLayout|First-Steps]]
      + [[ModelLayout|First-Steps]]
