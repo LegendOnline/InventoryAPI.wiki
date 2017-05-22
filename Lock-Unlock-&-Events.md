@@ -45,13 +45,14 @@ layout.set('r', new GUILabel("red", Material.STAINED_GLASS_PANE,(byte) 14));
 layout.set('b', new GUILabel("black", Material.STAINED_GLASS_PANE,(byte) 15));
 
 //Again we safe the object to manipulate it later on
-GUILabel gold = new GUILabel("gold", Material.GOLD_BLOCK);
+GUIButton gold = new GUIButton("gold", Material.GOLD_BLOCK);
 
 gold.addEvent( new GUIEvent() { //Lets add an event by creating an anonymous inner class such as in swing
     public void onClick( ComponentClickEvent event ) { //here we have multiple events we can choose to override
-        ((GUILabel)event.getComponent()).setIcon( Material.EMERALD_BLOCK ); //We can safely cast the clicked component to a label
-        //since we know it has to be one of the gold blocks
-        ( (GUILabel) event.getComponent() ).draw(); //We have to redraw the Component (label) to apply our changes
+        ((GUIButton)event.getComponent()).setIcon( Material.EMERALD_BLOCK );
+        //We can safely cast the clicked component to a button since we know it has to be one of the gold blocks
+        //We use a button because we want to interact with the component, since label are there to display text
+        ( (GUIButton) event.getComponent() ).draw(); //We have to redraw the Component (label) to apply our changes
         //And of course, do not forget the message!
         event.getPlayer().sendMessage( "Hey you clicked the gold block!" ); 
     }
