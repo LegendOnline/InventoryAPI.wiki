@@ -12,8 +12,8 @@ ExactLayout layout = new ExactLayout("rrrgggrrr",
                                      "rrrgggrrr");//every character represents one slot in your inventory
                                                   //the inventory size is automatically determined by the amount of characters
 //now we have to link every char with the wanted item:
-layout.set('r', new GUILabel("red", Material.STAINED_GLASS_PANE,(byte) 14)); //the GUILabel is just a norma, unmovable item with
-layout.set('g', new GUILabel("gold", Material.GOLD_BLOCK));                    // a custom name (e.g. in Swift JLabel.class)
+layout.set('r', new GUILabel("red", Material.STAINED_GLASS_PANE,(byte) 14)); //the GUILabel is just a normal, unmovable item with
+layout.set('g', new GUILabel("gold", Material.GOLD_BLOCK));                    // a custom name (e.g. in swing JLabel.class)
 layout.set('b', new GUILabel("black", Material.STAINED_GLASS_PANE,(byte) 15));//<- sub id of block STAINED_GLASS_PANE (e.g. black)
 layout.set('d', new GUILabel("diamond", Material.DIAMOND_BLOCK));
 
