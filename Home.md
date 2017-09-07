@@ -4,9 +4,9 @@
 + Tutorial:
   + [[First Steps|First-Steps]]
   + [[Lock/Unlock & Events|Lock-Unlock-&-Events]]
-  + [[Using different layouts|First-Steps]]
-    + [[ListLayout|First-Steps]]
-     + [[ModelLayout|First-Steps]]
+  + [[Using different layouts|Using-different-layouts]]
+    + [[ListLayout|ListLayout]]
+     + [[ModelLayout|ModelLayout]]
   + [[Using different elements|First-Steps]]
     + [[GUILinkedLabel|First-Steps]]
      + [[GUICounter|First-Steps]]
