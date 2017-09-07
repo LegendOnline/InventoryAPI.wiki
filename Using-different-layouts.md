@@ -3,5 +3,5 @@ Well, thats realy simple! As you might have seen in the prevous tutorials, we us
 And that exactly what layouts are supposed to do: automatically format the GUI for you.
 ## What layouts can I use?
 Currently there are two more layouts to use:
-+ [ListLayout]()
-+ [ModelLayout]()
++ [[ListLayout|ListLayout]]
++ [[ModelLayout|ModelLayout]]
