@@ -27,4 +27,6 @@
       + [[ListLayout|First-Steps]]
       + [[ModelLayout|First-Steps]]
       + [[PlainLayout|First-Steps]]
+ + Navigation:
+   + [[Pages, Queries and Routes|Navigation]]
    + Examples
