@@ -3,7 +3,7 @@ This is the perfect Page for you.<br>
 I will try to quickly sum up how to create an working, good looking inventory in a few lines of code!<br>
 
 ## This is what we want to achieve:
-![image](https://www.dropbox.com/s/o7o4854bv1qycge/2017-03-12_23.21.30.png?dl=1)
+![image](https://www.dl.dropboxusercontent.com/s/o7o4854bv1qycge/2017-03-12_23.21.30.png?dl=1)
 ## Code:
 ```java
 //firstly, we create a layout, this determines how our inventory should look like
