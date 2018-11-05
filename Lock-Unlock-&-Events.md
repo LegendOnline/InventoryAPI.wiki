@@ -72,7 +72,7 @@ gui.draw(player);
 ## Result:
 As you can see, we are able to take out the diamond block and click on the gold blocks to
 change them to emeralds and get a nice little message in the chat
-![](https://www.dropbox.com/s/rtkbo4u4glmd60g/2017-05-22_22.11.22.png?dl=1)
+![](https://www.dl.dropboxusercontent.com/s/rtkbo4u4glmd60g/2017-05-22_22.11.22.png?dl=1)
 **Next tutorial:** [[Using different layouts|First-Steps]]
 ## Articles you might be interested in:
 + [ExactLayout]()
